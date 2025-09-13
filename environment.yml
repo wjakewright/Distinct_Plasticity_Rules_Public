@@ -1,0 +1,30 @@
+name: plasticity_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python >= 3.8,<3.9
+  - dataclasses == 0.8
+  - matplotlib == 3.7.1
+  - notebook == 6.5.4
+  - numba == 0.58.1
+  - numpy == 1.22.3
+  - pandas == 1.3.1
+  - pip == 21.2.4
+  - scikit-image == 0.18.1
+  - scikit-learn == 1.2
+  - imbalanced-learn == 0.12.0
+  - scipy == 1.7.1
+  - seaborn == 0.11.2
+  - statsmodels == 0.12.2
+  - tabulate == 0.8.9
+  - scikit-posthocs == 0.7.0
+  - pingouin == 0.5.3
+  - git
+  - pip:
+    - opencv-python == 4.5.4.58
+    - black == 19.10b0
+    - dataframe-image == 0.1.1
+    - git+https://github.com/wjakewright/Activity_Viewer.git
+    - -e.
+
